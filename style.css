@@ -1,0 +1,244 @@
+.top{
+    background-color: #0c903e;
+    color: white;
+    text-align: center;
+    padding: 15px 0;
+    font-size: 40px;
+    font-weight: bold;
+    font-family: Arial;
+}
+.containerleftright{
+    display: flex;
+    justify-content: space-between;
+    width: 70%;
+    margin: 5px auto;
+    flex-direction: column;
+}
+.left, .right{
+    width: 60%;
+    padding:5px;
+}
+.main{
+    display: flex;
+    flex:1;
+    width: 70%;
+    margin:20px auto;
+}
+.content{
+    width: 80%;
+    padding: 20px;
+}
+
+.groupebouton p{
+    margin-bottom: 2px;
+}
+.button-style{
+    background-color: #0c903e;
+    color: white;
+    padding: 15px 32px;
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+    font-size: 18px;
+    margin: 2px 0px;
+    cursor: pointer;
+    font-weight: bold;
+    border: 2px solid black;
+    border-radius: 8px;
+    width: 200 px ;
+    margin-top: 0;
+}
+.button-style:hover{
+    background-color: rgb(16, 45, 98);
+    color: white;
+}
+.boutonsdroite{
+    text-align: right;
+    margin-top: -20px;
+}
+.boutonsgauche, .boutonsdroite{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+.photo-boutons-container{
+    display: flex;
+    flex-direction: row;
+    align-items: flex-start;
+    gap: 40px;
+    margin-top: 15px;
+    width: 100%;
+    justify-content: space-between;
+  
+}
+body.Monparcours-page{
+    background-color: #0c903e;
+    margin: 0;
+    padding: 0;
+    color: white;
+    font-family: Arial;
+ }
+.top-Monparcours{
+    display: flex;
+    align-items: center;
+    padding: 20px;
+    background-color: white;
+ }
+.photo-section {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    row-gap: 70px;
+    padding: 40px;
+    flex-wrap: wrap;
+}
+.photo-container{
+    width: 300px;
+    height: 220px;
+}
+.photo-container img{
+    width: 100%;
+    height: 100%;
+}
+.photo-container .titre{
+    background: black;
+    color: white;
+    width: 93%;
+    text-align: center;
+    padding: 10px;
+    opacity: 0;
+    font-size: 16px;
+}
+.photo-container:hover .titre{
+    opacity: 1;
+}
+.description-section{
+    margin-top: 30px;
+    padding: 20px;
+    text-align: center;
+    font-size: 18px;
+    background-color: white;
+    border-radius: 10px;
+    max-width: 800px;
+    margin-left: auto;
+    margin-right: auto;
+    color: #0c903e ;
+}
+body.Mesinterets-page{
+    background-color: #0c903e;
+    margin: 0;
+    padding: 0;
+    color: white;
+    font-family: Arial;
+ }
+.top-Mesinterets{
+    display: flex;
+    align-items: center;
+    padding: 20px;
+    background-color: white;
+ }
+.container_informations{
+    width: 88%;
+    margin: 2px auto;
+    padding: 30px;
+}
+#Iframe_VOLLEY{
+    border: 2px solid black;
+    border-radius: 5px;
+}
+#Iframe_VOLLEY_a{
+    color: blue;
+    text-decoration: none;
+    font-weight: bold;
+}
+#Iframe_VOLLEY_a:hover{
+    text-decoration: underline;
+}
+
+body.Mescompetences-page{
+    background-color: #0c903e;
+    margin: 0;
+    padding: 0;
+    color: white;
+    font-family: Arial;
+ }
+.top-Mescompetences{
+    display: flex;
+    align-items: center;
+    padding: 20px;
+    background-color: white;
+    }
+
+.containercompetences{
+    width:70%;
+    margin:auto;
+    align-items: center;
+    text-align: center;
+}
+
+.button-competences{
+    background-color: green;
+    color: white;
+    border: 5px solid black;
+    padding: 15px 40px;
+    text-align: center;
+    font-size: 18px;
+    font-weight: bold;
+    margin: 10px 60px;
+    border-radius: 10px;
+    box-shadow: 0 10px 15px green; /*0:effet, Ombre*/
+    font-family:'Times New Roman';
+}
+body.Mesexperiences-page{
+    background-color: #0c903e;
+    margin: 0;
+    padding: 0;
+    color: white;
+    font-family: Arial;
+ }
+.top-Mesexperiences{
+    display: flex;
+    align-items: center;
+    padding: 20px;
+    background-color: white;
+    }
+
+.containerexperiences{
+    width:80%;
+    margin:40px auto 0;
+    align-items: center;
+    text-align: left;
+    font-size: 25px;
+    line-height: 40px;
+}
+.containerexperiences table{
+    width:100%;
+    margin:auto;
+    align-items: center;
+    text-align: left;
+    font-size: 25px;
+    line-height: 40px;
+    border-collapse: collapse;
+}
+.date{
+    width:150 px;
+    font-weight: bold;
+    text-align: right;
+    padding-right: 15px;
+}
+
+.separator{
+    width: 20px;
+    color:white;
+    text-align: right;
+    padding-right: 15px;
+}
+.photoboul{
+    text-align: center;
+    margin-top: 10px;
+}
+
+.photoboul img{
+    border: 5px solid black;
+    display: inline-block;
+}
